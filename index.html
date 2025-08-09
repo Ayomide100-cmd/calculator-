@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <link rel="stylesheet" href="style.css" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calculator</title>
+</head>
+
+<body>
+    <div class="container">
+        <form>
+            <div class="display">
+                <input type="text" name="space">
+            </div>
+            <div>
+                <input type="button" value="AC" onclick="space.value = '' " class="function">
+                <input type="button" value="00" onclick="space.value += '00' " class="function">
+                <input type="button" value="." onclick="space.value += '.' " class="function">
+                <input type="button" value="/" onclick="space.value += '/' " class="function">
+            </div>
+            <div>
+                <input type="button" value="7" onclick="space.value += '7' ">
+                <input type="button" value="8" onclick="space.value += '8' ">
+                <input type="button" value="9" onclick="space.value += '9' ">
+                <input type="button" value="*" onclick="space.value += '*' " class="function">
+            </div>
+            <div>
+                <input type="button" value="4" onclick="space.value += '4' ">
+                <input type="button" value="5" onclick="space.value += '5' ">
+                <input type="button" value="6" onclick="space.value += '6' ">
+                <input type="button" value="-" onclick="space.value += '-' " class="function">
+            </div>
+            <div>
+                <input type="button" value="1" onclick="space.value += '1' ">
+                <input type="button" value="2" onclick="space.value += '2' ">
+                <input type="button" value="3" onclick="space.value += '3' ">
+                <input type="button" value="+" onclick="space.value += '+' " class="function">
+            </div>
+            <div>
+                <input type="button" value="0" onclick="space.value += '0' ">
+                <input type="button" value="DEL" onclick="space.value = space.value.toString().slice(0,-1)">
+                <input type="button" value="=" onclick="space.value = eval(space.value)" class="btn function">
+            </div>
+        </form>
+    </div>
+    <script src="script.js"></script>
+</body>
+
+</html>
